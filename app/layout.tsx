@@ -13,6 +13,13 @@ export const metadata: Metadata = {
   title: "LavixTech - Modern Web, Mobile & AI Solutions",
   description:
     "LavixTech builds powerful websites, mobile apps, CRM and AI automation solutions.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/logo.png", type: "image/png" },
+    ],
+    apple: "/logo.png",
+  },
 };
 
 export default function RootLayout({

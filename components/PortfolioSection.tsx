@@ -75,10 +75,10 @@ export default function PortfolioSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
               className="inline-flex items-center gap-2 px-3 py-1 rounded-full 
-                         bg-white/5 border border-white/10 mb-4"
+                         bg-white border border-slate-200 mb-4"
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse" />
-              <span className="text-xs text-slate-300 font-medium uppercase tracking-wider">
+              <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 animate-pulse" />
+              <span className="text-xs text-slate-600 font-medium uppercase tracking-wider">
                 Our Portfolio
               </span>
             </motion.div>
@@ -88,7 +88,7 @@ export default function PortfolioSection() {
               initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1 }}
-              className="text-3xl md:text-5xl font-bold text-white mb-3 tracking-tight"
+              className="text-3xl md:text-5xl font-bold text-slate-900 mb-3 tracking-tight"
             >
               Projects That{" "}
               <span className="gradient-text">Deliver Results</span>
@@ -99,7 +99,7 @@ export default function PortfolioSection() {
               initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="text-slate-400 text-base max-w-xl"
+              className="text-slate-600 text-base max-w-xl"
             >
               Real projects, real impact. Here&apos;s a glimpse of what we&apos;ve built
               for our clients.
@@ -113,8 +113,8 @@ export default function PortfolioSection() {
             transition={{ duration: 0.8, delay: 0.3 }}
             href="/portfolio"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full 
-                       text-sm font-medium text-white border border-white/15 
-                       hover:bg-white/5 hover:border-white/30 
+                       text-sm font-medium text-slate-800 border border-slate-200 bg-white
+                       hover:bg-slate-50 hover:border-slate-300 
                        transition-all duration-300 group whitespace-nowrap"
           >
             View All Projects
@@ -137,9 +137,10 @@ export default function PortfolioSection() {
               transition={{ duration: 0.6, delay: 0.1 * idx }}
               whileHover={{ y: -6 }}
               className="group relative rounded-2xl overflow-hidden 
-                         bg-slate-900/50 backdrop-blur-sm 
-                         border border-white/10 hover:border-white/20 
-                         hover:shadow-2xl hover:shadow-indigo-500/20 
+                         bg-white
+                         border border-slate-200 hover:border-slate-300 
+                         shadow-[0_8px_30px_rgba(15,23,42,0.06)]
+                         hover:shadow-2xl hover:shadow-indigo-500/15 
                          transition-all duration-500 cursor-pointer"
             >
               {/* Project Image */}
@@ -199,7 +200,7 @@ export default function PortfolioSection() {
               {/* Content */}
               <div className="p-5">
                 {/* Description */}
-                <p className="text-sm text-slate-400 mb-4 leading-relaxed">
+                <p className="text-sm text-slate-600 mb-4 leading-relaxed">
                   {project.description}
                 </p>
 
@@ -209,7 +210,7 @@ export default function PortfolioSection() {
                     <span
                       key={i}
                       className="px-2.5 py-1 rounded-md text-xs font-medium 
-                                 bg-white/5 text-slate-300 border border-white/10"
+                                 bg-slate-100 text-slate-700 border border-slate-200"
                     >
                       {tag}
                     </span>
@@ -218,9 +219,9 @@ export default function PortfolioSection() {
 
                 {/* View Case Study Link */}
                 <div className="flex items-center gap-1 text-xs font-semibold 
-                                text-slate-500 group-hover:text-white 
+                                text-slate-500 group-hover:text-indigo-600 
                                 transition-colors duration-300 pt-3 
-                                border-t border-white/5">
+                                border-t border-slate-100">
                   View Case Study
                   <ArrowUpRight
                     size={14}
@@ -240,8 +241,8 @@ export default function PortfolioSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
           className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 
-                     p-8 rounded-2xl bg-slate-900/30 border border-white/10 
-                     backdrop-blur-sm"
+                     p-8 rounded-2xl bg-white border border-slate-200 
+                     shadow-[0_8px_30px_rgba(15,23,42,0.04)]"
         >
           {[
             { number: "50+", label: "Projects Delivered" },

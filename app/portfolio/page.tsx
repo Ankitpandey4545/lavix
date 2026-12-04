@@ -28,7 +28,7 @@ const projects = [
     stats: "+250% Sales",
     year: "2025",
     duration: "8 weeks",
-    rating: 5,
+    rating: 4.9,
     gradient: "from-blue-600 to-cyan-500",
   },
   {
@@ -44,7 +44,7 @@ const projects = [
     stats: "50k+ Users",
     year: "2025",
     duration: "12 weeks",
-    rating: 5,
+    rating: 4.9,
     gradient: "from-purple-600 to-pink-500",
   },
   {
@@ -60,7 +60,7 @@ const projects = [
     stats: "80% Auto-Resolved",
     year: "2025",
     duration: "6 weeks",
-    rating: 5,
+    rating: 4.9,
     gradient: "from-emerald-600 to-teal-500",
   },
   {
@@ -76,7 +76,7 @@ const projects = [
     stats: "+180% Productivity",
     year: "2024",
     duration: "10 weeks",
-    rating: 5,
+    rating: 4.9,
     gradient: "from-orange-600 to-amber-500",
   },
   {
@@ -92,7 +92,7 @@ const projects = [
     stats: "+45% Conversions",
     year: "2024",
     duration: "3 weeks",
-    rating: 5,
+    rating: 4.9,
     gradient: "from-indigo-600 to-purple-500",
   },
   {
@@ -108,7 +108,7 @@ const projects = [
     stats: "10k+ Downloads",
     year: "2024",
     duration: "14 weeks",
-    rating: 5,
+    rating: 4.9,
     gradient: "from-rose-600 to-red-500",
   },
   {
@@ -124,7 +124,7 @@ const projects = [
     stats: "25k+ Students",
     year: "2024",
     duration: "12 weeks",
-    rating: 5,
+    rating: 4.9,
     gradient: "from-cyan-600 to-blue-500",
   },
   {
@@ -140,7 +140,7 @@ const projects = [
     stats: "100k+ Orders",
     year: "2024",
     duration: "16 weeks",
-    rating: 5,
+    rating: 4.9,
     gradient: "from-amber-600 to-yellow-500",
   },
   {
@@ -156,7 +156,7 @@ const projects = [
     stats: "5k+ Documents",
     year: "2024",
     duration: "8 weeks",
-    rating: 5,
+    rating: 4.9,
     gradient: "from-violet-600 to-purple-500",
   },
 ];
@@ -348,7 +348,7 @@ export default function PortfolioPage() {
                     {/* Rating + Duration */}
                     <div className="flex items-center gap-4 mb-4 text-xs">
                       <div className="flex items-center gap-1">
-                        {[...Array(project.rating)].map((_, i) => (
+                        {[...Array(5)].map((_, i) => (
                           <Star
                             key={i}
                             size={12}
@@ -356,6 +356,7 @@ export default function PortfolioPage() {
                             fill="#facc15"
                           />
                         ))}
+                        <span className="text-slate-400 ml-1">{project.rating}</span>
                       </div>
                       <span className="text-slate-500">•</span>
                       <span className="text-slate-400">

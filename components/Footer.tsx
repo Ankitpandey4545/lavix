@@ -100,7 +100,7 @@ export default function Footer() {
                        bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-600 
                        p-1 shadow-2xl shadow-purple-500/20"
           >
-            <div className="relative rounded-[22px] bg-slate-950/95 backdrop-blur-xl px-8 py-10 md:px-12 md:py-12">
+            <div className="relative rounded-[22px] bg-[#0b1020] backdrop-blur-xl px-8 py-10 md:px-12 md:py-12">
               <div className="grid lg:grid-cols-2 gap-8 items-center">
                 
                 {/* Left - Text */}
@@ -112,11 +112,11 @@ export default function Footer() {
                       Let&apos;s Work Together
                     </span>
                   </div>
-                  <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
+                  <h3 className="text-2xl md:text-3xl font-bold text-[#ffffff] mb-2">
                     Ready to Build Something{" "}
                     <span className="gradient-text">Amazing?</span>
                   </h3>
-                  <p className="text-slate-400 text-sm">
+                  <p className="text-[#94a3b8] text-sm">
                     Get a free consultation. No commitment, no pressure.
                   </p>
                 </div>
@@ -141,8 +141,8 @@ export default function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group inline-flex items-center gap-2 px-6 py-3 
-                               rounded-full text-white font-medium text-sm 
-                               border-2 border-white/20 hover:bg-white/10 
+                               rounded-full text-[#ffffff] font-medium text-sm 
+                               border-2 border-[rgba(255,255,255,0.25)] hover:bg-[rgba(255,255,255,0.08)] 
                                transition-all duration-300"
                   >
                     Book a Call

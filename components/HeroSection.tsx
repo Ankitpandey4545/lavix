@@ -172,7 +172,7 @@ export default function HeroSection() {
                   ))}
                 </div>
                 <p className="text-xs text-slate-500 mt-0.5">
-                  <span className="text-slate-900 font-semibold">5.0</span> from 50+ clients
+                  <span className="text-slate-900 font-semibold">4.9</span> from 50+ clients
                 </p>
               </div>
             </div>

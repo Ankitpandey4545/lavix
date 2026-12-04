@@ -918,15 +918,15 @@ export default function ServicesPage() {
                      bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-600 
                      p-1 shadow-2xl shadow-purple-500/30"
         >
-          <div className="relative rounded-[22px] bg-slate-950/90 
+          <div className="relative rounded-[22px] bg-[#0b1020] 
                           backdrop-blur-xl px-8 py-16 md:px-16 md:py-20 
                           text-center">
             
-            <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
+            <h2 className="text-3xl md:text-5xl font-bold text-[#ffffff] mb-6">
               Ready to Start Your{" "}
               <span className="gradient-text">Project?</span>
             </h2>
-            <p className="text-slate-300 text-lg mb-8 max-w-2xl mx-auto">
+            <p className="text-[#94a3b8] text-lg mb-8 max-w-2xl mx-auto">
               Get a free consultation with our AI experts. No commitment
               required.
             </p>
@@ -948,8 +948,8 @@ export default function ServicesPage() {
               <Link
                 href="/pricing"
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-full 
-                           text-white font-semibold border-2 border-white/20 
-                           hover:bg-white/10 transition-all duration-300"
+                           text-[#ffffff] font-semibold border-2 border-[rgba(255,255,255,0.25)] 
+                           hover:bg-[rgba(255,255,255,0.08)] transition-all duration-300"
               >
                 <DollarSign size={18} />
                 View Pricing
