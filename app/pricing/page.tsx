@@ -432,10 +432,7 @@ function ServiceSection({
               {/* Price + Timeline */}
               <div className="mb-5 pb-5 border-b border-white/10">
                 <div className="flex items-baseline gap-2 mb-2">
-                  <p
-                    className={`text-4xl font-bold bg-gradient-to-r 
-                                ${color} bg-clip-text text-transparent`}
-                  >
+                  <p className="text-4xl font-bold gradient-text">
                     {plan.price}
                   </p>
                   <span className="text-xs text-slate-500">USD</span>

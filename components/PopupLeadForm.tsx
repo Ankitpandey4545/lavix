@@ -76,6 +76,7 @@ export default function PopupLeadForm() {
         },
         publicKey
       );
+      });
 
       setStatus("success");
       
