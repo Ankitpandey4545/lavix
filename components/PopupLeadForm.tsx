@@ -125,7 +125,7 @@ export default function PopupLeadForm() {
             </button>
 
             {/* Header (Gradient) */}
-            <div className="relative bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-600 px-8 py-8 text-center overflow-hidden">
+            <div className="relative bg-linear-to-br from-indigo-600 via-purple-600 to-pink-600 px-8 py-8 text-center overflow-hidden">
               <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10" />
               <div className="relative z-10">
                 <div className="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center mx-auto mb-4 border border-white/30">
